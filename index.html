@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">TurismoExplorer</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <div class="hero-content fade-in">
+            <h1>Descubre el mundo con TurismoExplorer</h1>
+            <p>Los mejores destinos turísticos en un solo lugar</p>
+            <button onclick="window.location='#destinos'">Explorar Destinos</button>
+        </div>
+    </section>
+
+    <!-- Destinos -->
+    <section class="destinos" id="destinos">
+        <h2 class="fade-in">Destinos Populares</h2>
+        <div class="cards">
+            <div class="card fade-in">
+                <img src="https://source.unsplash.com/400x300/?beach" alt="Playa">
+                <h3>Playas Paradisíacas</h3>
+                <p>Relájate en las playas más hermosas del mundo.</p>
+            </div>
+            <div class="card fade-in">
+                <img src="https://source.unsplash.com/400x300/?mountains" alt="Montañas">
+                <h3>Aventura en Montañas</h3>
+                <p>Descubre paisajes impresionantes y actividades extremas.</p>
+            </div>
+            <div class="card fade-in">
+                <img src="https://source.unsplash.com/400x300/?city" alt="Ciudades">
+                <h3>Ciudades Icónicas</h3>
+                <p>Explora la cultura y la historia de grandes ciudades.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="servicios" id="servicios">
+        <h2 class="fade-in">Nuestros Servicios</h2>
+        <div class="services-list">
+            <div class="service fade-in">
+                <h3>Guías Turísticos</h3>
+                <p>Expertos que te acompañarán en cada destino.</p>
+            </div>
+            <div class="service fade-in">
+                <h3>Hospedaje</h3>
+                <p>Los mejores hoteles y alojamientos para tu confort.</p>
+            </div>
+            <div class="service fade-in">
+                <h3>Transporte</h3>
+                <p>Traslados seguros y cómodos a cada lugar turístico.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contacto" id="contacto">
+        <h2 class="fade-in">Contáctanos</h2>
+        <p class="fade-in">¿Listo para tu próxima aventura? ¡Escríbenos!</p>
+        <button class="fade-in" onclick="alert('Función de contacto próximamente')">Enviar Mensaje</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 TurismoExplorer. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
